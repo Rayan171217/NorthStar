@@ -1,0 +1,6 @@
+{
+  "name": "NorthStar",
+  "description": "The AI admissions consultant and profile builder for ambitious high school students targeting top global universities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
