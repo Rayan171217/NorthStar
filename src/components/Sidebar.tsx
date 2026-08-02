@@ -15,6 +15,8 @@ import {
   ChevronLeft,
   ChevronRight,
   X,
+  BrainCircuit,
+  CreditCard,
 } from 'lucide-react';
 
 interface SidebarProps {
@@ -42,6 +44,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
   const navItems: NavItem[] = [
     { id: 'home', label: 'Home Dashboard', icon: LayoutDashboard },
     { id: 'profile', label: 'Student Profile', icon: User },
+    { id: 'quiz', label: '30-Q Career Assessment', icon: BrainCircuit, badge: 'AI Quiz' },
     { id: 'roadmap', label: 'Strategy Roadmap', icon: GitCommit, badge: 'Q2 Active' },
     { id: 'opportunities', label: 'Opportunity Radar', icon: Radar, badge: '5 New' },
     { id: 'essay', label: 'AI Essay Coach', icon: FileText, badge: 'AI' },
@@ -49,6 +52,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
     { id: 'courses', label: 'Courses & Prep', icon: BookOpen },
     { id: 'coaching', label: 'Coaching & Mock Prep', icon: Users },
     { id: 'articles', label: 'Guides & AI Chats', icon: Compass, badge: '3 Chats' },
+    { id: 'pricing', label: 'Pricing & Plans', icon: CreditCard, badge: 'INR ₹' },
     { id: 'settings', label: 'Settings & API Keys', icon: Settings },
   ];
 

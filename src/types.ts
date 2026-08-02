@@ -1,6 +1,7 @@
 export type Tab =
   | 'home'
   | 'profile'
+  | 'quiz'
   | 'roadmap'
   | 'opportunities'
   | 'essay'
@@ -8,6 +9,7 @@ export type Tab =
   | 'courses'
   | 'coaching'
   | 'articles'
+  | 'pricing'
   | 'settings';
 
 export interface UniversityTarget {

@@ -24,6 +24,8 @@ import { CoursesTab } from './components/CoursesTab';
 import { CoachingTab } from './components/CoachingTab';
 import { ArticlesTab } from './components/ArticlesTab';
 import { SettingsTab } from './components/SettingsTab';
+import { CareerDiscoveryQuiz } from './components/CareerDiscoveryQuiz';
+import { PricingSection } from './components/PricingSection';
 
 import { FloatingMentorChat } from './components/FloatingMentorChat';
 
@@ -115,6 +117,12 @@ export default function App() {
 
             {activeTab === 'profile' && <ProfileTab student={student} />}
 
+            {activeTab === 'quiz' && (
+              <CareerDiscoveryQuiz
+                onSelectCareerRoadmap={() => setActiveTab('quiz')}
+              />
+            )}
+
             {activeTab === 'roadmap' && (
               <RoadmapTab initialRoadmap={MOCK_ROADMAP} />
             )}
@@ -136,6 +144,8 @@ export default function App() {
             {activeTab === 'coaching' && <CoachingTab />}
 
             {activeTab === 'articles' && <ArticlesTab />}
+
+            {activeTab === 'pricing' && <PricingSection />}
 
             {activeTab === 'settings' && (
               <SettingsTab

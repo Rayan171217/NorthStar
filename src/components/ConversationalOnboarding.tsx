@@ -46,9 +46,10 @@ export const ConversationalOnboarding: React.FC<ConversationalOnboardingProps> =
 
   const questions = [
     {
-      q: "Great to meet you! What grade are you in, and what subjects/degree pathways inspire you most?",
+      q: "Great to meet you! What grade are you in (Grades 9 to 12), and what subjects/degree pathways inspire you most?",
       options: [
         'Grade 11 · US/UK CS + Business Programs & IIT JEE',
+        'Grade 9 · Pre-Law, Public Policy & Debate',
         'Grade 12 · Economics & Data Science',
         'Grade 10 · Pre-Med & Bioengineering',
       ],
